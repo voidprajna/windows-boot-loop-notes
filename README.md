@@ -1,3 +1,5 @@
+中文 | [English](README.en.md)
+
 # 故障分享：Windows 无限重启（启动循环）
 
 ## 适用范围与基本规律
